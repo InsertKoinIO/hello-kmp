@@ -15,5 +15,8 @@ class MainActivity : AppCompatActivity() {
 
         val tv: TextView = findViewById(R.id.text_view)
         tv.text = presenter.print()
+        findViewById<TextView>(R.id.text_view).run {
+            text = presenter.print()
+        }
     }
 }
