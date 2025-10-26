@@ -60,6 +60,11 @@ android {
         targetSdk = 33
     }
     namespace = "com.example.helloworldkmp"
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
 }
 
 dependencies {
